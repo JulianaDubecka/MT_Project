@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-11-13",
+  "repository_name": "MT_Project",
+  "metric_tests_passed": {
+    "TrustMark_C_Compact_ResNet18": 7,
+    "TrustMark_Q_Balanced_ResNet50": 7
+  },
+  "notebook_code_syntax": "passed",
+  "notebook_repository_detection": "passed from repository root, parent project folder and model folder",
+  "readme_relative_links": "passed",
+  "scientific_python_files": "Active scripts remove explicit CPU-thread limit and record observed thread count; metric and transformation definitions unchanged. Archived completed result/source files unchanged.",
+  "tracked_private_path_scan": "passed",
+  "tracked_environment_dataset_weight_cache_symlink_scan": "passed",
+  "largest_file_check": "all tracked files below 100 MiB",
+  "publication_status": "local repository prepared; no GitHub remote created or upload performed",
+  "fresh_environment_install_on_another_machine": "not independently verified",
+  "environment_recipe": "Conda environment.yml plus requirements-portable.txt; syntax and OS markers checked; no fresh environment installation performed.",
+  "vscode_interpreter": "Run and Debug uses selected interpreter; notebooks accept mt_project Conda environment or local .venv."
+}

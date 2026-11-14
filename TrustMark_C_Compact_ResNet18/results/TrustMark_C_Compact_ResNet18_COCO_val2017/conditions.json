@@ -1,0 +1,132 @@
+[
+  {
+    "name": "clean",
+    "kind": "clean",
+    "primary": false
+  },
+  {
+    "name": "resize_0.5",
+    "kind": "resize",
+    "scale": 0.5,
+    "primary": false
+  },
+  {
+    "name": "resize_0.75",
+    "kind": "resize",
+    "scale": 0.75,
+    "primary": false
+  },
+  {
+    "name": "jpeg_50",
+    "kind": "jpeg",
+    "quality": 50,
+    "primary": false
+  },
+  {
+    "name": "jpeg_75",
+    "kind": "jpeg",
+    "quality": 75,
+    "primary": false
+  },
+  {
+    "name": "resize_jpeg_0.5_50",
+    "kind": "resize_jpeg",
+    "scale": 0.5,
+    "quality": 50,
+    "primary": true
+  },
+  {
+    "name": "jpeg_resize_0.5_50",
+    "kind": "jpeg_resize",
+    "scale": 0.5,
+    "quality": 50,
+    "primary": true
+  },
+  {
+    "name": "resize_jpeg_0.5_75",
+    "kind": "resize_jpeg",
+    "scale": 0.5,
+    "quality": 75,
+    "primary": true
+  },
+  {
+    "name": "jpeg_resize_0.5_75",
+    "kind": "jpeg_resize",
+    "scale": 0.5,
+    "quality": 75,
+    "primary": true
+  },
+  {
+    "name": "resize_jpeg_0.75_50",
+    "kind": "resize_jpeg",
+    "scale": 0.75,
+    "quality": 50,
+    "primary": true
+  },
+  {
+    "name": "jpeg_resize_0.75_50",
+    "kind": "jpeg_resize",
+    "scale": 0.75,
+    "quality": 50,
+    "primary": true
+  },
+  {
+    "name": "resize_jpeg_0.75_75",
+    "kind": "resize_jpeg",
+    "scale": 0.75,
+    "quality": 75,
+    "primary": true
+  },
+  {
+    "name": "jpeg_resize_0.75_75",
+    "kind": "jpeg_resize",
+    "scale": 0.75,
+    "quality": 75,
+    "primary": true
+  },
+  {
+    "name": "perspective_only",
+    "kind": "perspective",
+    "primary": false
+  },
+  {
+    "name": "chain_0.5_50",
+    "kind": "chain",
+    "scale": 0.5,
+    "quality": 50,
+    "primary": false
+  },
+  {
+    "name": "chain_0.5_75",
+    "kind": "chain",
+    "scale": 0.5,
+    "quality": 75,
+    "primary": false
+  },
+  {
+    "name": "chain_0.75_50",
+    "kind": "chain",
+    "scale": 0.75,
+    "quality": 50,
+    "primary": false
+  },
+  {
+    "name": "chain_0.75_75",
+    "kind": "chain",
+    "scale": 0.75,
+    "quality": 75,
+    "primary": false
+  },
+  {
+    "name": "resize_perspective_0.5",
+    "kind": "resize_perspective",
+    "scale": 0.5,
+    "primary": false
+  },
+  {
+    "name": "resize_perspective_0.75",
+    "kind": "resize_perspective",
+    "scale": 0.75,
+    "primary": false
+  }
+]

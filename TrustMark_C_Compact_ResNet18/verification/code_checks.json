@@ -1,0 +1,28 @@
+{
+  "initial_implementation_checks": {
+    "metric_unit_tests_passed": 7,
+    "notebook_syntax_verified": true,
+    "dataset_images_available": 5000,
+    "full_final_dataset_run_performed": false,
+    "model_variant": "C",
+    "inference_check_images": 2,
+    "inference_note": "Two-image/40-condition results match the pre-reorganization no-reversal version."
+  },
+  "completed_experiment_status": {
+    "status": "complete",
+    "completed": 5000,
+    "planned": 5000,
+    "elapsed_this_invocation_seconds": 7042.304475749959,
+    "scope": "val2017",
+    "limited_test": false
+  },
+  "note": "Initial implementation checks predate the completed dataset run. The saved results/status.json is the completed-run record. Repository packaging checks were run separately without repeating the experiment.",
+  "current_setup_checks": {
+    "checked_on": "2026-11-13",
+    "metric_unit_tests_passed": 7,
+    "cpu_thread_override_removed": true,
+    "run_name_suffix": "_DefaultThreads",
+    "notebook_syntax_verified": true,
+    "note": "Current code hashes are in source_hashes.json; completed result/source snapshots remain unchanged. No full rerun performed after removing thread override."
+  }
+}

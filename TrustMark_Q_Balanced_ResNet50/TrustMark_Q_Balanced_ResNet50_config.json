@@ -1,0 +1,24 @@
+{
+  "run_name": "TrustMark_Q_Balanced_ResNet50_COCO_val2017_DefaultThreads",
+  "scope": "val2017",
+  "image_limit": null,
+  "seed": 20261111,
+  "resize_factors": [
+    0.5,
+    0.75
+  ],
+  "jpeg_qualities": [
+    50,
+    75
+  ],
+  "perspective_fraction": 0.1,
+  "bootstrap_repeats": 1000,
+  "save_watermarked": true,
+  "save_all_transformed": false,
+  "example_images": 3,
+  "quality_method": "pixel_similarity_no_reversal",
+  "model_type": "Q",
+  "model_full_name": "TrustMark Q Balanced (ResNet-50)",
+  "decoder_architecture": "ResNet-50",
+  "dataset_directory": "../data/coco"
+}

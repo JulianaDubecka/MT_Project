@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run TrustMark C Compact (ResNet-18)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/TrustMark_C_Compact_ResNet18/run_TrustMark_C_Compact_ResNet18.py",
+      "cwd": "${workspaceFolder}/TrustMark_C_Compact_ResNet18",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Run TrustMark Q Balanced (ResNet-50)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/TrustMark_Q_Balanced_ResNet50/run_TrustMark_Q_Balanced_ResNet50.py",
+      "cwd": "${workspaceFolder}/TrustMark_Q_Balanced_ResNet50",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

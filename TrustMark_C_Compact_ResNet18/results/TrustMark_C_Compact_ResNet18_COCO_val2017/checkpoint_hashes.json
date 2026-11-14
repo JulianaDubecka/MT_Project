@@ -1,0 +1,5 @@
+{
+  "trustmark_C.yaml": "cf38887be05093c23c874ba999d38a70e1fbd2c67b18d388a64bc6446be661d2",
+  "encoder_C.ckpt": "2eeeaf02178976f04d0996280466a22e53418fee8d7c063990b1a039aec0a50b",
+  "decoder_C.ckpt": "ede8305d71b569a3a1c11cf51a76a7729a7ec2bc00e74b9a5d617458763b3a42"
+}

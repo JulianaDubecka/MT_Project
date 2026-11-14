@@ -1,0 +1,217 @@
+{
+  "documented_on": "2026-11-13",
+  "study": "Fixed pretrained image-watermark recovery under transformations; no training or adaptation",
+  "hardware": {
+    "processor": "Apple M3 Pro",
+    "unified_memory_bytes": 19327352832,
+    "unified_memory_gib": 18,
+    "architecture": "arm64"
+  },
+  "runtime": {
+    "python": "3.12.0",
+    "operating_system": "macOS 15.6.1",
+    "device": "mps",
+    "quality_cpu_threads": 4,
+    "pip": "26.3",
+    "vscode_observed_on_documentation_date": "1.145.0 (arm64)",
+    "extensions_observed": {
+      "Python": "2026.10.0",
+      "Python Debugger": "2026.6.0",
+      "Jupyter": "2025.9.1"
+    }
+  },
+  "requirements_snapshot_matches_both_completed_runs": true,
+  "dataset": {
+    "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2017.zip",
+    "archive_sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+    "images": 5000,
+    "dataset": "COCO 2017 val"
+  },
+  "seed": 20261111,
+  "quality_method": "pixel_similarity_no_reversal",
+  "watermark": {
+    "encoding": "binary",
+    "ecc": "BCH_5",
+    "useful_payload_bits": 61,
+    "raw_codeword_bits": 100,
+    "strength": 1.0,
+    "training": false
+  },
+  "preprocessing": {
+    "exif_orientation": true,
+    "color": "RGB",
+    "pre_embedding_size": [
+      512,
+      512
+    ],
+    "pre_embedding_resize": "Pillow ImageOps.fit centre crop + LANCZOS",
+    "decoder_resize": "TrustMark native model_resolution_dec (245 for these variants), BILINEAR"
+  },
+  "ssim": {
+    "gaussian_window": 11,
+    "sigma": 1.5,
+    "K1": 0.01,
+    "K2": 0.03,
+    "population_covariance": true,
+    "data_range": 255,
+    "channels": "mean RGB",
+    "valid_windows_only": true
+  },
+  "inference_note": "Automatic MPS on supported Mac; otherwise CPU. This code does not automatically choose CUDA.",
+  "models": [
+    {
+      "folder": "TrustMark_C_Compact_ResNet18",
+      "configuration": {
+        "run_name": "TrustMark_C_Compact_ResNet18_COCO_val2017",
+        "scope": "val2017",
+        "image_limit": null,
+        "seed": 20261111,
+        "resize_factors": [
+          0.5,
+          0.75
+        ],
+        "jpeg_qualities": [
+          50,
+          75
+        ],
+        "perspective_fraction": 0.1,
+        "bootstrap_repeats": 1000,
+        "quality_cpu_threads": 4,
+        "save_watermarked": true,
+        "save_all_transformed": false,
+        "example_images": 3,
+        "quality_method": "pixel_similarity_no_reversal",
+        "model_type": "C",
+        "model_full_name": "TrustMark C Compact (ResNet-18)",
+        "decoder_architecture": "ResNet-18",
+        "dataset_directory": "../data/coco"
+      },
+      "environment": {
+        "python": "3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "device": "mps",
+        "packages": {
+          "trustmark": "0.9.2",
+          "torch": "2.15.0",
+          "torchvision": "0.29.2",
+          "numpy": "2.5.4",
+          "Pillow": "13.0.0",
+          "matplotlib": "3.11.2",
+          "certifi": "2026.10.23"
+        },
+        "code_hashes": {
+          "run_TrustMark_C_Compact_ResNet18.py": "76ebdca6c25caf57403ed54bf7cf9ac4fc7cb9f4a7805bc05b8eb260c4fde1b4",
+          "experiment_utils.py": "bbdd37b41ae8feefe895d34a43e8497924733b7759b2da4fed38d167e69a6d12"
+        }
+      },
+      "checkpoint_sha256": {
+        "trustmark_C.yaml": "cf38887be05093c23c874ba999d38a70e1fbd2c67b18d388a64bc6446be661d2",
+        "encoder_C.ckpt": "2eeeaf02178976f04d0996280466a22e53418fee8d7c063990b1a039aec0a50b",
+        "decoder_C.ckpt": "ede8305d71b569a3a1c11cf51a76a7729a7ec2bc00e74b9a5d617458763b3a42"
+      },
+      "status": {
+        "status": "complete",
+        "completed": 5000,
+        "planned": 5000,
+        "elapsed_this_invocation_seconds": 7042.304475749959,
+        "scope": "val2017",
+        "limited_test": false
+      },
+      "embedding_summary": {
+        "n_images": 5000,
+        "mean_finite_psnr_db": 40.09098085737239,
+        "infinite_psnr_count": 0,
+        "mean_ssim": 0.9905314454326183,
+        "mean_embedding_seconds": 0.032306019415752965,
+        "ssim": {
+          "window": 11,
+          "sigma": 1.5,
+          "population_covariance": true,
+          "channel_aggregation": "mean RGB",
+          "data_range": 255,
+          "valid_window_support_only": true
+        }
+      }
+    },
+    {
+      "folder": "TrustMark_Q_Balanced_ResNet50",
+      "configuration": {
+        "run_name": "TrustMark_Q_Balanced_ResNet50_COCO_val2017",
+        "scope": "val2017",
+        "image_limit": null,
+        "seed": 20261111,
+        "resize_factors": [
+          0.5,
+          0.75
+        ],
+        "jpeg_qualities": [
+          50,
+          75
+        ],
+        "perspective_fraction": 0.1,
+        "bootstrap_repeats": 1000,
+        "quality_cpu_threads": 4,
+        "save_watermarked": true,
+        "save_all_transformed": false,
+        "example_images": 3,
+        "quality_method": "pixel_similarity_no_reversal",
+        "model_type": "Q",
+        "model_full_name": "TrustMark Q Balanced (ResNet-50)",
+        "decoder_architecture": "ResNet-50",
+        "dataset_directory": "../data/coco"
+      },
+      "environment": {
+        "python": "3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "device": "mps",
+        "packages": {
+          "trustmark": "0.9.2",
+          "torch": "2.15.0",
+          "torchvision": "0.29.2",
+          "numpy": "2.5.4",
+          "Pillow": "13.0.0",
+          "matplotlib": "3.11.2",
+          "certifi": "2026.10.23"
+        },
+        "code_hashes": {
+          "run_TrustMark_Q_Balanced_ResNet50.py": "5d1c79a47824cb13afb08ed9b1f818f1a86ae48493fa48e0233f22f3cb3e0447",
+          "experiment_utils.py": "bbdd37b41ae8feefe895d34a43e8497924733b7759b2da4fed38d167e69a6d12"
+        }
+      },
+      "checkpoint_sha256": {
+        "trustmark_Q.yaml": "43f37103f92efa8bd6b1c5902bb537cc12a981dc699fca19d9bb7de8c62d03d9",
+        "encoder_Q.ckpt": "dc382c3f6b4fd568b27d6fbb763d6ffc2d2587126d84afe9d5ee95b4c5d99826",
+        "decoder_Q.ckpt": "e3d9cea5406a26590735719f8f15cb10802b11852ae69047eaf4cf17214df781"
+      },
+      "status": {
+        "status": "complete",
+        "completed": 5000,
+        "planned": 5000,
+        "elapsed_this_invocation_seconds": 4377.913501834031,
+        "scope": "val2017",
+        "limited_test": false
+      },
+      "embedding_summary": {
+        "n_images": 5000,
+        "mean_finite_psnr_db": 41.94167449007934,
+        "infinite_psnr_count": 0,
+        "mean_ssim": 0.9926438434180531,
+        "mean_embedding_seconds": 0.03789473029556684,
+        "ssim": {
+          "window": 11,
+          "sigma": 1.5,
+          "population_covariance": true,
+          "channel_aggregation": "mean RGB",
+          "data_range": 255,
+          "valid_window_support_only": true
+        }
+      }
+    }
+  ],
+  "current_execution": {
+    "cpu_thread_policy": "PyTorch default; no explicit thread override",
+    "run_name_suffix": "_DefaultThreads",
+    "environment_file": "environment.yml",
+    "note": "The other recorded runtime/model settings describe the included completed runs, which used four CPU threads."
+  }
+}

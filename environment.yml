@@ -1,0 +1,8 @@
+name: mt_project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.0
+  - pip
+  - pip:
+      - -r requirements-portable.txt

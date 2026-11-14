@@ -1,0 +1,8 @@
+{
+  "primary": "TrustMark_C_Compact_ResNet18",
+  "optional_second": "TrustMark_Q_Balanced_ResNet50",
+  "quality_method": "pixel_similarity_no_reversal",
+  "dataset": "COCO 2017 validation, 5000 images",
+  "full_final_runs_completed": true,
+  "documentation_verified_on": "2026-11-13"
+}

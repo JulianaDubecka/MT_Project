@@ -1,0 +1,15 @@
+{
+  "n_images": 5000,
+  "mean_finite_psnr_db": 41.94167449007934,
+  "infinite_psnr_count": 0,
+  "mean_ssim": 0.9926438434180531,
+  "mean_embedding_seconds": 0.03789473029556684,
+  "ssim": {
+    "window": 11,
+    "sigma": 1.5,
+    "population_covariance": true,
+    "channel_aggregation": "mean RGB",
+    "data_range": 255,
+    "valid_window_support_only": true
+  }
+}

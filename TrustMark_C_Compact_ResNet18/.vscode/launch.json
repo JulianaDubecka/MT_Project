@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run TrustMark C Compact (ResNet-18)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_TrustMark_C_Compact_ResNet18.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

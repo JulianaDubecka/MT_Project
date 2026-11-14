@@ -1,0 +1,13 @@
+{
+  "repository_name": "MT_Project",
+  "title": "ASSESSING THE ROBUSTNESS OF TRUSTMARK INVISIBLE IMAGE WATERMARKING UNDER SEQUENTIAL IMAGE PROCESSING",
+  "author": "Juliana Dubecka",
+  "prepared_on": "2026-11-13",
+  "models": [
+    "TrustMark_C_Compact_ResNet18",
+    "TrustMark_Q_Balanced_ResNet50"
+  ],
+  "dataset": "COCO 2017 val2017 (5000 images)",
+  "quality_method": "pixel_similarity_no_reversal",
+  "publication_status": "prepared locally; not yet published to GitHub"
+}

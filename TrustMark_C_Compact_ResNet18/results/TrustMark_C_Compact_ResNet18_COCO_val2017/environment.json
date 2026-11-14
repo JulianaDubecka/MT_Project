@@ -1,0 +1,18 @@
+{
+  "python": "3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "device": "mps",
+  "packages": {
+    "trustmark": "0.9.2",
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "numpy": "2.5.4",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "certifi": "2026.10.23"
+  },
+  "code_hashes": {
+    "run_TrustMark_C_Compact_ResNet18.py": "76ebdca6c25caf57403ed54bf7cf9ac4fc7cb9f4a7805bc05b8eb260c4fde1b4",
+    "experiment_utils.py": "bbdd37b41ae8feefe895d34a43e8497924733b7759b2da4fed38d167e69a6d12"
+  }
+}
