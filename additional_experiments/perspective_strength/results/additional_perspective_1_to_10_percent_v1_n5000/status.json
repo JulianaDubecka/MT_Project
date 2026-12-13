@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "models": [
+    "C",
+    "Q"
+  ],
+  "images_per_model": 5000,
+  "conditions_per_image": 11,
+  "is_full_validation_run": true,
+  "experiment_role": "later additional experiment"
+}

@@ -1,0 +1,27 @@
+{
+  "signature": "17e5ec51154bcfd2309d211ee6a07ae388702046dbb2e301ed296a1898eea5e0",
+  "environment": {
+    "python": "3.12.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "device": "mps",
+    "cpu_threads_observed": 5,
+    "packages": {
+      "trustmark": "0.9.2",
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "numpy": "2.5.4",
+      "Pillow": "13.0.0",
+      "matplotlib": "3.11.2",
+      "certifi": "2026.10.23"
+    },
+    "checkpoints": {
+      "trustmark_C.yaml": "cf38887be05093c23c874ba999d38a70e1fbd2c67b18d388a64bc6446be661d2",
+      "encoder_C.ckpt": "2eeeaf02178976f04d0996280466a22e53418fee8d7c063990b1a039aec0a50b",
+      "decoder_C.ckpt": "ede8305d71b569a3a1c11cf51a76a7729a7ec2bc00e74b9a5d617458763b3a42"
+    },
+    "script_sha256": "15aebc9901ecb1b6e5b77d4c4138c2a4cdbed14e85f04f365846a77da90e7468",
+    "main_reference_manifest_sha256": "dce36773fb4cf65831e26e8270173b44ab710f2690d2661480f0655832e1cdab",
+    "watermarks": "reused matching saved main run",
+    "note": "The completed main runs used four CPU threads. Current scripts use PyTorch defaults; no explicit resource limits are set."
+  }
+}
