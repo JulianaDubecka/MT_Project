@@ -3,7 +3,7 @@
 This additional experiment was prepared after the main sequential processing study.
 It investigates perspective strength separately, following the recovery loss seen
 at the original 10% setting. It does not replace or retrospectively change the main
-experiment. The earlier 100 image exploration is stored separately below.
+experiment.
 
 ## Dataset and settings
 
@@ -64,11 +64,5 @@ Clean and 10% controls are compared with the saved main experiment results.
 Working caches and example images stay under Git ignored `outputs/`. Reports,
 CSV results and graph files under `results/` can be committed after your run.
 Validation runs using `--limit` have separate names and are excluded from Git.
-
-## Earlier exploration
-
-`exploratory_100_images_2026_11_16/` contains the already completed **C only, 100
-image pilot**, with 16 strength settings. Its reports and graphs are historical
-exploratory evidence, not the new full validation result and not Q results.
 
 See the repository [setup](../../SETUP.md) and [main experiment details](../../documentation/EXPERIMENT_DETAILS.md).

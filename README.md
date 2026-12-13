@@ -130,5 +130,4 @@ A separate [perspective strength experiment](additional_experiments/perspective_
 was prepared after the main study. It uses both C and Q on the same full 5,000
 COCO validation images, testing perspective alone at 1% through 10%, with 0% as
 a clean control. Its code, notebook and results are kept separate from the main
-experiment. The earlier 100 image C pilot is labelled as exploratory; full
-additional run completion is recorded in its own `status.json`.
+experiment. Full additional run completion is recorded in its own `status.json`.
