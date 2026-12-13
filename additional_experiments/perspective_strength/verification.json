@@ -1,0 +1,32 @@
+{
+  "checked_on": "2026-12-13",
+  "full_run_defaults": {
+    "models": [
+      "C",
+      "Q"
+    ],
+    "images_per_model": 5000,
+    "conditions_per_image": 11,
+    "total_measurements": 110000
+  },
+  "validation_runs": {
+    "additional_perspective_1_to_10_percent_v1_test2_n2": {
+      "C_and_Q_passed": true,
+      "main_endpoint_matches_per_model": "4/4",
+      "graphs": 10,
+      "full_run": false
+    },
+    "additional_perspective_1_to_10_percent_v1_test2_regenerated_n2": {
+      "C_and_Q_passed": true,
+      "main_endpoint_matches_per_model": "4/4",
+      "graphs": 10,
+      "full_run": false
+    }
+  },
+  "warp_pixels_and_quality_match_main": true,
+  "notebook_syntax": "passed",
+  "fresh_watermark_generation_path": "validated on two images per model without main caches",
+  "full_5000_image_additional_run_performed": false,
+  "publication": "prepared locally; not uploaded",
+  "script_sha256": "15aebc9901ecb1b6e5b77d4c4138c2a4cdbed14e85f04f365846a77da90e7468"
+}

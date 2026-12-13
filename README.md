@@ -123,3 +123,12 @@ recorded, and results are saved as tables and graphs for comparing both models.
 - [Machine-readable specifications](EXPERIMENT_SPECIFICATIONS.json)
 - [TrustMark official implementation and papers](https://github.com/adobe/trustmark)
 - [COCO dataset](https://cocodataset.org/)
+
+## Later additional experiment
+
+A separate [perspective strength experiment](additional_experiments/perspective_strength/README.md)
+was prepared after the main study. It uses both C and Q on the same full 5,000
+COCO validation images, testing perspective alone at 1% through 10%, with 0% as
+a clean control. Its code, notebook and results are kept separate from the main
+experiment. The earlier 100 image C pilot is labelled as exploratory; full
+additional run completion is recorded in its own `status.json`.

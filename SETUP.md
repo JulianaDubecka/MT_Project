@@ -65,3 +65,11 @@ Use a new `run_name` after changes, and run only one process per run name.
 See [experiment details](documentation/EXPERIMENT_DETAILS.md) for scientific
 settings and [recorded specifications](EXPERIMENT_SPECIFICATIONS.json) for the
 original run environment.
+
+## Additional perspective experiment
+
+Use the same environment. Open
+`additional_experiments/perspective_strength/Additional_perspective_experiment.ipynb`,
+select the project interpreter and run all cells. The default processes all 5,000
+validation images for C and Q; tables and graphs are displayed and saved in that
+folder. See its README for outputs and resuming.

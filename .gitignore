@@ -14,3 +14,6 @@
 *.onnx
 # Temporary console logs
 *.log
+
+# Additional experiment validation runs; full results remain trackable
+/additional_experiments/perspective_strength/results/*_test*/

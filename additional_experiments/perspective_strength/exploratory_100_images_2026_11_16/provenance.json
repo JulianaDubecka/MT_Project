@@ -1,0 +1,24 @@
+{
+  "signature": "6a72be8f0df01f5e0d2e32e5ece2e1d6b4f32044759a893fea7a45b9bdbcb7a8",
+  "environment": {
+    "python": "3.12.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "device": "mps",
+    "cpu_threads_observed": 5,
+    "packages": {
+      "trustmark": "0.9.2",
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "numpy": "2.5.4",
+      "Pillow": "13.0.0",
+      "matplotlib": "3.11.2",
+      "certifi": "2026.10.23"
+    },
+    "checkpoints": {
+      "trustmark_C.yaml": "cf38887be05093c23c874ba999d38a70e1fbd2c67b18d388a64bc6446be661d2",
+      "encoder_C.ckpt": "2eeeaf02178976f04d0996280466a22e53418fee8d7c063990b1a039aec0a50b",
+      "decoder_C.ckpt": "ede8305d71b569a3a1c11cf51a76a7729a7ec2bc00e74b9a5d617458763b3a42"
+    },
+    "script_sha256": "3d38decb92f4a8ce0e523a25f8487339ea42de03e64056ba6011e2e9ac0ef757"
+  }
+}
